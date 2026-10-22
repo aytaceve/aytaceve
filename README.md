@@ -24,7 +24,7 @@ Patient app for a private hospital in Turkey. Built it with React Native and shi
 **[Medicabil App](https://apps.apple.com/az/app/medicabil/id1383657293)**
 
 
-### · HopHop / Java, Spring Boot
+### · Voyagera / Java, Spring Boot
 
 App is for the people who enjoys the real world interactive quest games. Where people find the answer of the questions based on their knowledge and cues in their surroundings. Making it with Java/Spring Boot
 
