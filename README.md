@@ -17,11 +17,10 @@ Created a new base for the Airport Kiosk software that has a clean code and work
 *Quavis, Ankara.*
 **[Quavis Linkedin](https://www.linkedin.com/company/quavis-qualified-aviation-solutions)**
 
-### · Medicabil - Hospital patient app / React Native
+### · Medicabil - Hospital patient app / Java/Spring Boot React Native
 
-Patient app for a private hospital in Turkey. Built it with React Native and shipped to the App Store and Google Play.
+Patient app for a private hospital in Turkey.
 *Irshi*
-**[Medicabil App](https://apps.apple.com/az/app/medicabil/id1383657293)**
 
 
 ### · Voyagera / Java, Spring Boot
